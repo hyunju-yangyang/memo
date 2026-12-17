@@ -68,9 +68,9 @@ export default function Home() {
         <header className="flex flex-col gap-space-8 px-space-8">
           <p className="min-h-[22px] text-caption-md text-text-muted">{today}</p>
           <h1 className="text-heading-xl text-text-primary">
-            오늘까지 메모를
+            You&apos;ve written
             <br />
-            <span className="text-primary">{memos.length}</span>개 남겼어요
+            <span className="text-primary">{memos.length}</span> {memos.length === 1 ? "memo" : "memos"} so far
           </h1>
         </header>
 
